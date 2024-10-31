@@ -6,7 +6,7 @@
 - [Functional Requirements](Functional-Requirements)
 
 ## Meeting Reports
-- [Meeting 10-10-2024](Meeting-10-10-2024)
+- [Meeting 10-10-2024](https://github.com/Veromc24/ISO2-2024-A04/wiki/Meeting-10%E2%80%9010%E2%80%902024)
 - [Meeting 14-10-2024](Meeting-14-10-2024)
 - [Meeting 21-10-2024](Meeting-21-10-2024)
 - [Meeting 29-10-2024](Meeting-29-10-2024)
