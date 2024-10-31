@@ -12,6 +12,7 @@
 - Discover data in databases via connectors (e.g., JDBC, ODBC).
 - Describe data using metadata at conceptual, logical, and physical levels.
 - Describe the data lifecycle through data lineage.
+- Log in
 
 # Functional Requirements for Different User Types:
 
