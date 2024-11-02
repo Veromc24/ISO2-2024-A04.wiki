@@ -1,6 +1,6 @@
 # **Project Wiki**
 
-[Home](Home) 
+# [Home](Home) 
 
 ## **Project Products**
 - ### [Functional Requirements](Functional-Requirements)
