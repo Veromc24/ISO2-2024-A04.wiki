@@ -6,6 +6,8 @@
 - ### [Functional Requirements](Functional-Requirements)
 - ### [Functional Requirements Glossary](Functional-Requirements-Glossary)
 - ### [Planning Decisions and Justification](Planning-Decisions-and-Justifications-(PUD))
+- ### [Functional Requirements Mapping to Use Cases](Functional-Requirements-Mapping-to-Use-Cases)
+- ### [Project Planning](Project-Planning)
 
 ## **Meeting Reports**
 - [Meeting 10-10-2024](https://github.com/Veromc24/ISO2-2024-A04/wiki/Meeting-10%E2%80%9010%E2%80%902024)
