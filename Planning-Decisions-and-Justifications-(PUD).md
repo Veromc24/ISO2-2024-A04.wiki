@@ -23,7 +23,7 @@ By finalizing these use cases, we ensure that dependent elements are fully estab
 ## Elaboration and Construction Phases
 
 - **Elaboration Phase**: Will cover the completion of the 9 use cases listed above, across **9 iterations**. This phase focuses on building a foundational structure by addressing dependencies.
-- **Construction Phase**: Following the elaboration phase, the remaining functionality will be developed. Out of a total of **31 Functional Requirements**, **22 FRs remain** to be developed after baselining. This construction work will take **22 iterations**, focusing on adding features and enhancing the project as per its objectives.
+- **Construction Phase**: Following the elaboration phase, the remaining functionality will be developed. Out of a total of **29 Functional Requirements**, **20 FRs remain** to be developed after baselining. This construction work will take **20 iterations**, focusing on adding features and enhancing the project as per its objectives.
 
 ## Iteration Breakdown and Cost Estimation
 
@@ -31,8 +31,8 @@ To simplify planning, the project is divided into three phases, each with design
 
 1. **Iteration 0 (Inception Phase)**: Initial phase covering foundational tasks, with an assumed cost of **€1,000** for resources.
 2. **Iterations 1–9 (Elaboration Phase)**: Dedicated to completing the baseline requirements, as outlined above.
-3. **Iterations 10–31 (Construction Phase)**: Comprising **22 iterations** to develop remaining functionalities.
-4. **Iteration N (N = 23) (Transition Phase)**: Final phase where project wrap-up tasks (e.g., integration, testing, deployment, and documentation) will be completed. An estimated cost of **€2,000** is allocated for this final iteration to cover human resource requirements.
+3. **Iterations 10–29 (Construction Phase)**: Comprising **22 iterations** to develop remaining functionalities.
+4. **Iteration N (N = 30) (Transition Phase)**: Final phase where project wrap-up tasks (e.g., integration, testing, deployment, and documentation) will be completed. An estimated cost of **€2,000** is allocated for this final iteration to cover human resource requirements.
 
 > **Note**: These costs are based on estimated human resource expenses. Additional costs, if identified, should be included to ensure accurate project budgeting.
 
