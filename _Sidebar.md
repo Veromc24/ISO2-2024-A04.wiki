@@ -14,3 +14,4 @@
 - [Meeting 14-10-2024](https://github.com/Veromc24/ISO2-2024-A04/wiki/Meeting-14%E2%80%9010%E2%80%902024)
 - [Meeting 21-10-2024](https://github.com/Veromc24/ISO2-2024-A04/wiki/Meeting-21%E2%80%9010%E2%80%902024)
 - [Meeting 29-10-2024](https://github.com/Veromc24/ISO2-2024-A04/wiki/Meeting-29%E2%80%9010%E2%80%902024)
+- [Meeting 04-11-2024](https://github.com/Veromc24/ISO2-2024-A04/wiki/Meeting-04%E2%80%9011%E2%80%902024)
