@@ -40,3 +40,7 @@
 
 ### For Metadata Users:
 - Access metadata and assets, subject to security restrictions.
+
+### Relationships/Dependencies between requirements
+
+![WhatsApp Image 2024-11-07 at 08 51 01](https://github.com/user-attachments/assets/88cc45f6-d7c2-4ebe-aa5a-84f4691313f1)
