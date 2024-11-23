@@ -10,6 +10,7 @@
 - ### [Project Planning](Project-Planning)
 - ### [Project Diary](https://github.com/Veromc24/ISO2-2024-A04/wiki/Project-Diary)
 - ### [Self‐assessment](https://github.com/Veromc24/ISO2-2024-A04/wiki/Self%E2%80%90assessment)
+- ### [Testing Repositories](https://github.com/Veromc24/ISO2-2024-A04/wiki/Testing-Repositories)
 
 ## **Meeting Reports**
 * ### [Meeting 10-10-2024](https://github.com/Veromc24/ISO2-2024-A04/wiki/Meeting-10%E2%80%9010%E2%80%902024)
