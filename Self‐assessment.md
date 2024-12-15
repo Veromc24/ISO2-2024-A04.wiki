@@ -15,14 +15,14 @@ To begin our self-assessment, we will reflect on our contributions, challenges, 
  
 **Contributions:** As a group, we collaborated effectively, meeting deadlines and producing high-quality work. We supported each other well and managed tasks efficiently.  
 **Challenges:** Some minor delays in individual contributions affected the pace at times.  
-**Improvement**: Enhance overall communication and ensure smoother coordination in future projects.
+**Improvement:** Enhance overall communication and ensure smoother coordination in future projects.
 
 ---
 
 ### **2. Carlos Ruiz García-Casarrubios**
-**Contributions:** I think Delivered quality work, excelling in technical tasks and meeting deadlines.
-**Challenges:** I Occasionally needed slight reminders to stay fully focused during key moments.
-**Improvement:** I have Strengthen attention to detail to maintain consistency.
+**Contributions:** I think Delivered quality work, excelling in technical tasks and meeting deadlines.<Br>
+**Challenges:** I Occasionally needed slight reminders to stay fully focused during key moments. <Br>
+**Improvement:** I have Strengthen attention to detail to maintain consistency.<Br>
 
 ### **Group Evaluation (9/10)**
 
