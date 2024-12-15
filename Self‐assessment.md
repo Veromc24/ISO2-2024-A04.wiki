@@ -6,7 +6,7 @@ To begin our self-assessment, we will reflect on our contributions, challenges, 
 
 ---
 
-### **1. David Guzmán Martín-Serrano (Coordinator)**   
+### **1. David Guzmán Martín-Serrano**   
 **Contributions:** I have tried to do my best and helped others whenever needed, ensuring tasks were completed efficiently and on time.  
 **Challenges:** I struggled with managing my time well and sometimes focused too much on helping others, which affected my own task completion.  
 **Improvement:** Work on better time management and balance helping others with completing my own tasks.
