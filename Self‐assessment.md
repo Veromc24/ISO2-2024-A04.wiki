@@ -3,42 +3,13 @@ To begin our self-assessment, we will reflect on our contributions, challenges, 
 
 
 # Self-Assessment Report  
-## **David Guzmán Martín-Serrano**
 
 ---
 
-### **1. Veronica Martínez Cid (Coordinator) (9/10)**   
-**Contributions:** Organized the team and managed timelines masterfully, ensuring smooth progress and coordination.  
-**Challenges:** Tends to feel overwhelmed when multiple people ask questions or seek input simultaneously.  
-**Improvement:** Develop techniques to handle pressure and maintain focus during high-demand situations.
-
----
-
-### **2. Carlos Ruiz García-Casarrubios (9/10)**  
-**Contributions:** Delivered high-quality work, excelling in technical tasks and meeting deadlines.  
-**Challenges:** Occasionally needed slight reminders to stay fully focused during key moments.  
-**Improvement:** Strengthen attention to detail to maintain consistency.
-
----
-
-### **3. Jorge Carrascosa Clemente (9/10)**  
-**Contributions:** Consistently delivers work in perfect condition, almost always meeting expectations.  
-**Challenges:** Occasionally makes small errors during submission or final uploads.  
-**Improvement:** Double-check work before finalizing to avoid minor mistakes.
-
----
-
-### **4. David Fernández Lizcano (9/10)**  
-**Contributions:** Completed tasks on time and supported the team when needed.  
-**Challenges:** Occasionally needed gentle reminders to stay focused and fully engaged.  
-**Improvement:** Work on maintaining consistent participation and attention throughout the project.
-
----
-
-### **5. Carlos Monteagudo Lozano (8/10)**  
-**Contributions:** Showed interest in delivering quality work by asking questions and seeking clarification when needed.  
-**Challenges:** Struggled with focus and meeting deadlines, which occasionally slowed team progress.  
-**Improvement:** Work on time management and maintaining consistent commitment to the project.
+### **1. David Guzmán Martín-Serrano (Coordinator)**   
+**Contributions:** I have tried to do my best and helped others whenever needed, ensuring tasks were completed efficiently and on time.  
+**Challenges:** I struggled with managing my time well and sometimes focused too much on helping others, which affected my own task completion.  
+**Improvement:** Work on better time management and balance helping others with completing my own tasks.
 
 ---
 
