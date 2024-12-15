@@ -40,9 +40,23 @@ To begin our self-assessment, we will reflect on our contributions, challenges, 
 **Improvement:** Work on better time management and balance helping others with completing my own tasks.
 
 ### **Group Evaluation (9/10)**
-**Contributions:** As a team, we worked collaboratively and maintained a strong commitment to achieving high-quality results. Each member brought valuable skills and expertise, allowing us to divide tasks effectively and ensure most deadlines were met. Our communication was a significant strength, helping us to address challenges and provide mutual support throughout the project. 
-**Challenges:**Despite our overall success, there were occasional delays caused by individual workloads, which created minor disruptions in the workflow. Some team members, including myself, found it challenging to consistently balance tasks with other responsibilities, resulting in occasional bottlenecks. Additionally, there were moments when we could have benefited from clearer task delegation or more proactive updates to avoid last-minute adjustments.  
+**Contributions:** As a team, we worked collaboratively and maintained a strong commitment to achieving high-quality results. Each member brought valuable skills and expertise, allowing us to divide tasks effectively and ensure most deadlines were met. Our communication was a significant strength, helping us to address challenges and provide mutual support throughout the project. <Br>
+**Challenges:** Despite our overall success, there were occasional delays caused by individual workloads, which created minor disruptions in the workflow. Some team members, including myself, found it challenging to consistently balance tasks with other responsibilities, resulting in occasional bottlenecks. Additionally, there were moments when we could have benefited from clearer task delegation or more proactive updates to avoid last-minute adjustments.  
 **Improvement:** To improve, the team can focus on enhancing coordination by setting clearer expectations and more detailed timelines for each phase of the project. More frequent check-ins and an early identification of potential delays will help ensure smoother progress. By continuing to foster open communication and refining our planning methods, we can strengthen our performance and deliver even better results in the future.
 
+---
+### **4. Verónica Martínez Cid**  
+
+**Contributions:** I organized the team and managed timelines effectively, ensuring smooth progress and coordination throughout the project.  
+**Challenges:** I sometimes felt overwhelmed when multiple team members sought input or asked questions simultaneously.  
+**Improvement:** I will work on developing better strategies to prioritize tasks and manage interactions more efficiently during busy periods.  
+
+### **Group Evaluation (7/10)**  
+
+**Contributions:** The team managed to complete the project successfully, with everyone contributing to key deliverables. We supported one another and maintained a steady workflow.  
+**Challenges:** Communication within the group was inconsistent at times, leading to misunderstandings and unnecessary delays. Additionally, some tasks lacked clear ownership, which hindered overall efficiency.  
+**Improvements:** To perform better in future projects, the group needs to establish clearer communication protocols, assign responsibilities more effectively, and ensure accountability to maintain momentum and consistency.  
+
+---
 
 
