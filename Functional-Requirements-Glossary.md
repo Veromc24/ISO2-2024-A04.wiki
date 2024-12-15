@@ -28,7 +28,7 @@ Each FR has a unique ID in the format: `FR.ID.OWNER.VERSION`
   - **DS**: Data Stakeholder
   - **SM**: Security Management
   - **DQ**: Data Quality Manager
-- **VERSION**: Indicates the version of the requirement.
+- **VERSION**: Indicates the version of the requirement. (I decidedd to leave this here as an explanation but it is wrong after our 07/11/2024 lesson)
 
 ## Versioning Format
 
