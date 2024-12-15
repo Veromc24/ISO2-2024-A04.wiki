@@ -11,11 +11,12 @@ To begin our self-assessment, we will reflect on our contributions, challenges, 
 **Challenges:** I struggled with managing my time well and sometimes focused too much on helping others, which affected my own task completion.  
 **Improvement:** Work on better time management and balance helping others with completing my own tasks.
 
-Group Evaluation (9/10)
+### **Group Evaluation (9/10)**
  
-Contributions: As a group, we collaborated effectively, meeting deadlines and producing high-quality work. We supported each other well and managed tasks efficiently.  
-Challenges: Some minor delays in individual contributions affected the pace at times.  
-Improvement: Enhance overall communication and ensure smoother coordination in future projects.
+**Contributions:** As a group, we collaborated effectively, meeting deadlines and producing high-quality work. We supported each other well and managed tasks efficiently.  
+**Challenges:** Some minor delays in individual contributions affected the pace at times.  
+**Improvement**: Enhance overall communication and ensure smoother coordination in future projects.
+
 ---
 
 
