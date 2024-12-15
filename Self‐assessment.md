@@ -19,5 +19,15 @@ To begin our self-assessment, we will reflect on our contributions, challenges, 
 
 ---
 
+### **2. Carlos Ruiz García-Casarrubios**
+**Contributions:** I think Delivered quality work, excelling in technical tasks and meeting deadlines.
+**Challenges:** I Occasionally needed slight reminders to stay fully focused during key moments.
+**Improvement:** I have Strengthen attention to detail to maintain consistency.
+
+### **Group Evaluation (9/10)**
+
+**Contributions:** The team worked cohesively, meeting deadlines and maintaining a high standard of output. Everyone supported each other, and tasks were managed effectively.  
+**Challenges:** Minor delays in some individual tasks occasionally slowed progress.  
+**Improvements:** Focus on enhancing communication and streamlining coordination to ensure even smoother project execution in the future.
 
 
