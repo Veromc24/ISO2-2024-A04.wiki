@@ -7,7 +7,7 @@ To begin our self-assessment, we will reflect on our contributions, challenges, 
 
 ---
 
-### **1. Veronica Martínez Cid (9/10)**  
+### **1. Veronica Martínez Cid (Coordinator) (9/10)**   
 **Contributions:** Organized the team and managed timelines masterfully, ensuring smooth progress and coordination.  
 **Challenges:** Tends to feel overwhelmed when multiple people ask questions or seek input simultaneously.  
 **Improvement:** Develop techniques to handle pressure and maintain focus during high-demand situations.
