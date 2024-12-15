@@ -7,6 +7,7 @@
 - ### [Functional Requirements Glossary](Functional-Requirements-Glossary)
 - ### [Planning Decisions and Justification](Planning-Decisions-and-Justifications-(PUD))
 - ### [Functional Requirements Mapping to Use Cases](Functional-Requirements-Mapping-to-Use-Cases)
+- ### [Essential Quality Characteristics and Integration into Development](Essential-Quality-Characteristics-and-Integration-into-Development)
 - ### [Project Planning](Project-Planning)
 - ### [Project Diary](https://github.com/Veromc24/ISO2-2024-A04/wiki/Project-Diary)
 - ### [Self‐assessment](https://github.com/Veromc24/ISO2-2024-A04/wiki/Self%E2%80%90assessment)
