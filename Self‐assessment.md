@@ -59,4 +59,15 @@ To begin our self-assessment, we will reflect on our contributions, challenges, 
 
 ---
 
+### **5. David Fernández Lizcano**   
+**Contributions:** I completed my tasks mostly on time and I tried to be flexible in order to let others schedule their tasks before me so they could be more comfortable and so they had less inconvenients.  
+**Challenges:** I sometimes forgot about some deadlines because of the other classes' workload.  
+**Improvement:** I have to be more aware of deadlines and a little more organised.
 
+### **Group Evaluation (9/10)**
+ 
+**Contributions:** The great teamwork and communication have carried us to the correct development of the project.  
+**Challenges:** Minor issues like problems with delays and coordination but nothing too important.  
+**Improvement:** Improve communication and coordination in order to achieve a smoother and more effective workflow.
+
+---
