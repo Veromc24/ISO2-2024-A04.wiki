@@ -34,7 +34,7 @@ Each FR has a unique ID in the format: `FR.ID.OWNER.VERSION`
 
 The version format is structured as `M.m.P`:
 
-- **M** (Major): Denotes a whole version.
+- **M** (Major): Denotes a whole version. (after a lesson we changed our major concept bacuse we thought it would start being a decimal number)
 - **m** (Minor): Reflects new versions following updates.
 - **P** (Patch): Used for error corrections.
 
