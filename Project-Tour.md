@@ -119,5 +119,9 @@ Our experience emphasized the importance of planning, traceability, and adaptabi
 
 _This is a narrated and more interesting version of the [Project Diary](Project-Diary)_
 
-
+Pages not mentioned but done:
+- _[Essential Quality Characteristics and Integration into Development](Essential-Quality-Characteristics-and-Integration-into-Development)_
+- _[Self-assestment](Self‐assessment)_ (our **humble** opinion)
+- _[Testing Repositories](Testing-Repositories)_
+- The meeting reports
 
