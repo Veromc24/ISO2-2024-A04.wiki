@@ -109,7 +109,7 @@ _[Page 5 of the Google Spreadsheet](https://docs.google.com/spreadsheets/d/1-tlK
 
 ![gitflow](https://github.com/user-attachments/assets/377877fc-fb62-411a-8e1d-a9b6b3d8f0f2)
 
-_As a little disclaimer, some of the teammates used github for the first time during this project so we ask of you to turn a blind eye for the many mistakes of commits done in the wrong place and similar things ;)_
+_As a little disclaimer, some of the teammates used github for the first time during this project so we ask of you to turn a blind eye for the many mistakes of commits done in the wrong place and similar things ;)_ Also at the beginning, some branches were created that at the end ew did not use as our understanding of the project changed as the lessons took place. The components brances C1, C2, ... were meant to grow from Client/Server but the github web decided not to.  
 
 ### Conclusion
 
