@@ -35,7 +35,7 @@ To begin our self-assessment, we will reflect on our contributions, challenges, 
 
 ### **3. Carlos Monteagudo Lozano**
 
-**Contributions:** I have consistently worked to complete tasks and contribute meaningfully to the team's progress.
+**Contributions:** I have consistently worked to complete tasks and contribute meaningfully to the team's progress.                        
 **Challenges:** I struggled with managing my time well, which affected my own task completion.  
 **Improvement:** Work on better time management and balance helping others with completing my own tasks.
 
