@@ -68,15 +68,37 @@ Regarding Visual Paradigm, some of us faced significant challenges due to unusua
 
 ## Visual Paradigm in Action
 
+<br><br>
+
 Speaking of diagrams, traceability was a crucial aspect of our project, as it demonstrated the iterative and incremental approach we had learned to adopt.
 
 ![trazeability](https://github.com/user-attachments/assets/1a607096-d1fc-43bd-8d2c-5e986821ac70)
+
+<br><br><br>
 
 Our diagram process to apply software engineering followed this sequence:
 
 **Use Case Diagram** → **Analysis Model (Static)** *(Analysis Diagram)* → **Analysis Model (Dynamic)** *(Communication Diagram)* → **Class Diagram** (for code generation)  
 
 ![diagram_structure](https://github.com/user-attachments/assets/cc5f98f6-81b3-472e-8366-766518d9e567)
+<br><br>
+
+For our class diagrams we have the 3 layers:
+<br>
+![Captura de pantalla 2024-12-16 203526](https://github.com/user-attachments/assets/328787b1-ee9a-487f-b8c6-d92e6d30bad2)
+
+<br><br><br>
+
+We take the Functional Requirement: `Assign tasks to stakeholders via a ticketing system` `FR.20.DO.1.0.0`
+- We started with our use case diagram:
+![Captura de pantalla 2024-12-16 203250](https://github.com/user-attachments/assets/8a718b38-c024-4e3a-9732-ae097d70a214)
+- Followed by an static analysis one:
+![Captura de pantalla 2024-12-16 203358](https://github.com/user-attachments/assets/8d67bb7c-b532-41f8-8527-009473e852f3)
+- After that, a communication follows:
+![Captura de pantalla 2024-12-16 203414](https://github.com/user-attachments/assets/87eb2890-bc32-4705-af1b-a2ef72e8197d)
+- Last before the code generation, a class diagram:
+![Captura de pantalla 2024-12-16 203435](https://github.com/user-attachments/assets/b7d97009-1fe5-4b0f-885d-80d56be2f5a5)
+
 
 ## Components and code generation
 This takes us to the components. Our components were made up of functional requirements that shared common key functionality.
