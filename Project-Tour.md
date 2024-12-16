@@ -117,5 +117,7 @@ Throughout the project, we followed a structured, step-by-step approach, tacklin
 
 Our experience emphasized the importance of planning, traceability, and adaptability, reinforcing key lessons in teamwork and software development that will benefit our future projects.
 
+_This is a narrated and more interesting version of the [Project Diary](Project-Diary)_
+
 
 
