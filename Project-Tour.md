@@ -12,6 +12,7 @@ After that, discussions began about the components, including clients and server
 
 ![diagramaRequisitos](https://github.com/user-attachments/assets/18b9a2e6-0789-4bc0-bebe-11377d3d6e05)
 ### Moving on from Functional Requirements.
+
 Taking into account which requirements had more dependencies, we assigned priorities from 1 to 4 based on risk, with 1 representing the highest priority.
 _[Functional Requirements Glossary](Functional-Requirements-Glossary)_
 After completing this, the mapping from Functional Requirements to Use Cases followed a 1:1 ratio.
@@ -54,7 +55,7 @@ To put it simply, instead of following the RADIT phases (Requirements, Analysis,
 
 During the week of 04/11/2024, we focused on creating all the use case diagrams for every use case. Fortunately, this was an easy fix. We revisited our agenda and adjusted it to an iteration-oriented approach, where each person would be responsible for one iteration per week and would commit their diagrams accordingly.
 
-The final version:  _[Pages 1 and 2 of this Google Spreadsheet](https://docs.google.com/spreadsheets/d/1-tlKGDvtq1Z8Bmrp-Og5T7a-8hTlR2yfy2b-DaZR-XY/edit?gid=585076607#gid=585076607 )_
+The final version:  _[Pages 1](https://docs.google.com/spreadsheets/d/1-tlKGDvtq1Z8Bmrp-Og5T7a-8hTlR2yfy2b-DaZR-XY/edit?gid=901153989#gid=901153989)_ _[and 2 of this Google SpreadSheet](https://docs.google.com/spreadsheets/d/1-tlKGDvtq1Z8Bmrp-Og5T7a-8hTlR2yfy2b-DaZR-XY/edit?gid=1815101156#gid=1815101156)_
 
 ## From Chaos to Coordination: GitHub’s Role in Our Project
 A GitHub functionality that proved invaluable to us was the Issues feature. Each week, the coordinator would create an issue for that week’s workload, and every team member would comment on it to inform the coordinator when their part was completed. Most discussions about the tasks were also held within the corresponding issue.
@@ -80,7 +81,7 @@ Our diagram process to apply software engineering followed this sequence:
 ## Components and code generation
 This takes us to the components. Our components were made up of functional requirements that shared common key functionality.
 
-_[Page 4 of the Google Spreadsheet](https://docs.google.com/spreadsheets/d/1-tlKGDvtq1Z8Bmrp-Og5T7a-8hTlR2yfy2b-DaZR-XY/edit?gid=585076607#gid=585076607 )_
+_[Page 4 of the Google Spreadsheet](https://docs.google.com/spreadsheets/d/1-tlKGDvtq1Z8Bmrp-Og5T7a-8hTlR2yfy2b-DaZR-XY/edit?id=216823072#gid=216823072)_
 
 
 At this point, to generate the code, we had to decide which components would be part of the **client** and which would be part of the **server**.  
@@ -105,7 +106,7 @@ As mentioned earlier, many team members encountered issues with the **Visual Par
 
 When a component was fully developed, it was merged into either the **client or server branch**. The **main branch** only contained the overall project structure, while the **client and server branches** were created as extensions from it.
 
-_[Page 5 of the Google Spreadsheet](https://docs.google.com/spreadsheets/d/1-tlKGDvtq1Z8Bmrp-Og5T7a-8hTlR2yfy2b-DaZR-XY/edit?gid=585076607#gid=585076607 )_
+_[Page 5 of the Google Spreadsheet](https://docs.google.com/spreadsheets/d/1-tlKGDvtq1Z8Bmrp-Og5T7a-8hTlR2yfy2b-DaZR-XY/edit?id=1235364965#gid=1235364965 )_
 
 ![gitflow](https://github.com/user-attachments/assets/377877fc-fb62-411a-8e1d-a9b6b3d8f0f2)
 
