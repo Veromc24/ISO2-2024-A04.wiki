@@ -6,7 +6,7 @@ When the project first started, the freedom we were given was so vast that we di
 
 Our first step was to create a list of functional requirements, which was straightforward since the problem statement provided a list that has remained largely unchanged from the beginning. The only addition was a login feature to access the system.
 
-_[Functional Requirements](Functional-Requirements)_
+_[Functional Requirements](https://github.com/Veromc24/ISO2-2024-A04/wiki/Functional-Requirements)_
 
 After that, discussions began about the components, including clients and servers, and how many applications we would need. To better organize the team and gain a clearer understanding of the tasks ahead, we analyzed the relationships and dependencies between the functional requirements. We also created a diagram to represent these connections.
 
@@ -14,12 +14,12 @@ After that, discussions began about the components, including clients and server
 ### Moving on from Functional Requirements.
 
 Taking into account which requirements had more dependencies, we assigned priorities from 1 to 4 based on risk, with 1 representing the highest priority.
-_[Functional Requirements Glossary](Functional-Requirements-Glossary)_
+_[Functional Requirements Glossary](https://github.com/Veromc24/ISO2-2024-A04/wiki/Functional-Requirements-Glossary)_
 After completing this, the mapping from Functional Requirements to Use Cases followed a 1:1 ratio.
 
 The IDs we initially used followed the format FR.ID.OWNER.VERSION, where the owner could be "general," "data stakeholder," or similar. For Use Cases, the format remained the same, but "FR" was substituted with "UC."
 
-_[Functional Requirements Mapping to Use Cases](Functional-Requirements-Mapping-to-Use-Cases)_
+_[Functional Requirements Mapping to Use Cases](https://github.com/Veromc24/ISO2-2024-A04/wiki/Functional-Requirements-Mapping-to-Use-Cases)_
 
 
 This decision was made fairly early on, when our understanding of versioning was limited. A few weeks before the end of the sessions, it was explained to us again, and we updated to the final version:  
@@ -45,9 +45,9 @@ _[Page 3 of this Google Spreadsheet](https://docs.google.com/spreadsheets/d/1-tl
 
 That was fixed and our PUD planning was coming along.
 
-_[Planning Decisions and Justification](Planning-Decisions-and-Justifications-(PUD))_ 
+_[Planning Decisions and Justification](https://github.com/Veromc24/ISO2-2024-A04/wiki/Planning-Decisions-and-Justifications-(PUD))_ 
 
-_[Project Planning](Project-Planning)_
+_[Project Planning](https://github.com/Veromc24/ISO2-2024-A04/wiki/Project-Planning)_
 
 As we finally had a plan to follow, things seemed promising—or so we thought. We hadn’t fully grasped how to adhere to the PUD planning, as we were accustomed to working in a more flexible and sequential manner. This new approach required a significant shift in our mindset.
 
@@ -140,11 +140,12 @@ Throughout the project, we followed a structured, step-by-step approach, tacklin
 
 Our experience emphasized the importance of planning, traceability, and adaptability, reinforcing key lessons in teamwork and software development that will benefit our future projects.
 
-_This is a narrated and more interesting version of the [Project Diary](Project-Diary)_
+_This is a narrated and more interesting version of the [Project Diary](https://github.com/Veromc24/ISO2-2024-A04/wiki/Project-Diary)_
 
 Pages not mentioned but done:
-- _[Essential Quality Characteristics and Integration into Development](Essential-Quality-Characteristics-and-Integration-into-Development)_
-- _[Self-assestment](Self‐assessment)_ (our **humble** opinion)
-- _[Testing Repositories](Testing-Repositories)_
+- _[Essential Quality Characteristics and Integration into Development](https://github.com/Veromc24/ISO2-2024-A04/wiki/Essential-Quality-Characteristics-and-Integration-into-Development)_
+- _[Self-assestment](https://github.com/Veromc24/ISO2-2024-A04/wiki/Self%E2%80%90assessment)_ (our **humble** opinion)
+- _[Course Assessment](https://github.com/Veromc24/ISO2-2024-A04/wiki/Course-Assessment)_
+- _[Testing Repositories](https://github.com/Veromc24/ISO2-2024-A04/wiki/Testing-Repositories)_
 - The meeting reports
 
