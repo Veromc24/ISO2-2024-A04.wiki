@@ -1,0 +1,6 @@
+This course has been an incredibly valuable experience, and I’ve learned so much along the way. One of the biggest takeaways for me has been the improvement in my management and coordination skills, which I feel much more confident about now. The content we explored was not only practical but also genuinely fascinating, and I can see how it will be incredibly useful moving forward. It was especially exciting to dive into topics that align so well with our group’s interests, particularly as 4 out of 6 of us are in the software engineering intensification.
+
+One point I would like to highlight is that at the very beginning, with so much information to absorb and the freedom to structure our work as we wished, I initially found it a bit challenging and we felt a bit lost trying to navigate everything. However, as the course progressed, this became easier to manage, and we truly came to appreciate the independence and flexibility this approach encouraged, it made us more confident of our work and project.
+
+Overall, I am so grateful for everything we’ve learned and for how engaging and relevant this course has been. Thank you for creating such a meaningful and enriching experience!😄
+ 
