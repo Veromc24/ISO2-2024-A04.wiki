@@ -106,4 +106,4 @@ Our last meeting was reflective and future-focused. We reviewed all the lessons 
 
 ---
 
-### 25/11/2024 (write about branching)
+### 25/11/2024 (write about branching).
